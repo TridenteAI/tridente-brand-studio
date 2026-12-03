@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tridente.AG Brand Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Identidade visual Tridente.AG v2.1: logotipo, cores, tipografia, universo visual, motion, aplicações, templates e arquivos.">
+<style>
+/* VOICE work: o portal oficial de uma marca, editorial e preciso
+   IDEA o próprio Brand Book da Tridente virado site: Papel, faixas Navy/Abissal, hastes a 45°
+   PICTURE as lâminas 3D oficiais sangradas no topo, com o símbolo na faixa de essência
+   COLOUR Papel #FAFAF8, Preto logo #1B1C1E, Navy #071A3D, Abissal #030814; Azul #0589F8 e Turquesa #00D8DA; quente só em acento
+   TYPE TRI Sans 2.1 variável em tudo (é a fonte da marca)
+   LAYOUT laptop: título à esquerda sobre o render sangrado; telefone: título, render, botões */
+@font-face{font-family:"TRI Sans";src:url("assets/font/tri-sans-vf.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--papel:#FAFAF8;--branco:#fff;--ink:#1B1C1E;--grafite:#3A3E45;--texto2:#666A70;--nevoa:#DDE2E7;--gelo:#E9F8FB;--navy:#071A3D;--abissal:#030814;--noturno:#0D2F6E;--azul:#0589F8;--turq:#00D8DA;--cobalto:#1F5BD8;--ciano:#7EF0F2;--verm:#D73616;--laranja:#F39321;--max:1240px;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--papel);color:var(--ink);font:400 17px/1.55 "TRI Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:var(--cobalto)}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,56px)}
+h3{font-size:22px;letter-spacing:-.015em}
+p{margin:0}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:var(--max);margin:0 auto}
+.dark{background:var(--navy);color:#fff}
+.abis{background:var(--abissal);color:#fff}
+.gelo{background:var(--gelo)}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--grafite);max-width:60ch;margin-top:18px}
+.dark .lede,.abis .lede{color:#B9C6DC}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:48px}
+.head .lede{margin:0}
+.note{font-size:15px;color:var(--texto2);max-width:75ch}
+.dark .note,.abis .note{color:#9FB0CF}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;font:600 16px "TRI Sans",system-ui;text-decoration:none;border:0;cursor:pointer;background:var(--cobalto);color:#fff;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);transition:background .16s var(--ease),transform .16s var(--ease)}
+.btn:hover{background:#174bb8;transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--turq);outline-offset:3px}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+/* navegação */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(3,8,20,.94);backdrop-filter:blur(10px);color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--abissal);z-index:21}
+.nav .in{display:flex;align-items:center;gap:28px;height:64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:none}
+.nav img{height:24px;flex:none}
+.nav .in>a,.nav li{flex:none}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a{display:block;padding:10px 12px;color:#B9C6DC;text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap;position:relative}
+.nav a:hover{color:#fff}
+.nav a[aria-current=true]{color:#fff}
+.nav a[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;background:var(--turq)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;min-height:min(86svh,820px);display:grid;align-items:end}
+.hero .bg{position:absolute;inset:-6% -2% -6% 30%;background:url("assets/3d/Tridente_3D_Fundo_Laminas_45_Navy.webp") center/cover no-repeat;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 30%,rgba(7,26,61,0) 70%),linear-gradient(0deg,rgba(7,26,61,.9),rgba(7,26,61,0) 45%)}
+.hero .in{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(52px,9vw,128px);letter-spacing:-.04em;line-height:.95;max-width:10ch}
+.hero .lede{color:#C9D4E8;max-width:46ch}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:24px;margin-top:64px;padding-top:24px;border-top:1px solid rgba(255,255,255,.18)}
+.facts b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.facts span{color:#9FB0CF;font-size:15px}
+/* essência */
+.ess{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:end}
+.ess h3{border-top:2px solid var(--ink);padding-top:18px}
+.ess i{display:block;width:28px;background:linear-gradient(var(--turq),var(--azul));clip-path:polygon(0 14px,50% 0,100% 14px,100% 100%,0 100%)}
+.ess div:nth-child(1) i{height:96px;background:var(--navy)}
+.ess div:nth-child(2) i{height:140px}
+.ess div:nth-child(3) i{height:96px;background:var(--navy)}
+.ess p{color:var(--texto2);margin-top:6px}
+/* logotipo */
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.logos figure{margin:0}
+.logos .tile{display:grid;place-items:center;aspect-ratio:16/10;padding:12%}
+.logos .tile img{max-height:100%;width:auto}
+.logos figcaption{font-size:15px;margin-top:10px;color:var(--grafite)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:56px}
+.rules h3{margin-bottom:10px}
+.rules p,.rules li{color:var(--grafite);font-size:16px}
+.rules ul{margin:0;padding-left:20px}
+/* cores */
+.prim{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;min-height:340px}
+.sw{all:unset;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;padding:20px;color:var(--c);background:var(--b);transition:transform .16s var(--ease)}
+.sw:hover{transform:translateY(-4px)}
+.sw:focus-visible{outline:2px solid var(--turq);outline-offset:-4px}
+.sw b{font-size:20px}
+.sw small{display:block;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}
+.sec{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
+.sec .sw{min-height:132px;padding:14px}
+.sec .sw b{font-size:16px}
+.copied{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
+.copied.on{opacity:1}
+.grads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
+.grads>div>div{height:120px}
+.grads p{font-size:15px;color:var(--grafite);margin-top:10px}
+.prop{margin-top:56px;display:grid;gap:20px}
+.prop .bar{display:flex;height:44px}
+.prop .bar span{display:block}
+.prop p{font-size:15px;color:var(--grafite);margin-top:8px}
+/* tipografia */
+.lab{display:grid;grid-template-columns:320px minmax(0,1fr);gap:0;background:var(--branco);border:1px solid var(--nevoa)}
+.ctrl{padding:24px;border-right:1px solid var(--nevoa);display:grid;gap:18px;align-content:start}
+.ctrl label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.ctrl label span{display:flex;justify-content:space-between;font-weight:600}
+.ctrl output{font-weight:400;color:var(--texto2);font-variant-numeric:tabular-nums}
+.ctrl input[type=range]{width:100%;accent-color:var(--cobalto);height:28px}
+.ctrl select,.ctrl textarea{font:16px "TRI Sans",system-ui;padding:10px;border:1.5px solid var(--nevoa);background:#fff;color:var(--ink);border-radius:0}
+.ctrl textarea{resize:vertical;min-height:72px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:500 14px "TRI Sans",system-ui;padding:8px 12px;border:1.5px solid var(--nevoa);background:#fff;color:var(--ink);cursor:pointer;min-height:40px}
+.chips button[aria-pressed=true]{border-color:var(--cobalto);background:var(--gelo);color:var(--cobalto)}
+.stage{padding:clamp(24px,4vw,56px);min-height:460px;display:flex;align-items:center;overflow:hidden;transition:background .24s,color .24s}
+.stage p{font-family:"TRI Sans";overflow-wrap:break-word;width:100%;white-space:pre-wrap}
+.weights{margin-top:56px;display:grid;gap:4px}
+.weights div{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:baseline;gap:16px;border-bottom:1px solid var(--nevoa);padding-block:8px}
+.weights small{color:var(--texto2);font-size:14px;font-variant-numeric:tabular-nums}
+.weights span{font-size:clamp(22px,3vw,36px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.glyphs{margin-top:56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));border-top:1px solid var(--nevoa);border-left:1px solid var(--nevoa)}
+.glyphs span{display:grid;place-items:center;aspect-ratio:1;font-size:30px;border-right:1px solid var(--nevoa);border-bottom:1px solid var(--nevoa);transition:background .16s,color .16s}
+.glyphs span:hover{background:var(--navy);color:var(--turq)}
+.gtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:56px}
+/* universo */
+.r3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.r3 figure{margin:0}
+.r3 .im{aspect-ratio:4/3;overflow:hidden;background:var(--navy)}
+.r3 .im.cl{background:#EEF0F2}
+.r3 .im.tp{background:repeat conic-gradient(#f1f3f5 0 25%,#fff 0 50%) 0 0/24px 24px}
+.r3 img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.r3 .tp img{object-fit:contain;padding:8%}
+.r3 figure:hover img{transform:scale(1.04)}
+.r3 figcaption,.fotos figcaption{font-size:14px;color:var(--texto2);margin-top:8px}
+.r3 figcaption b,.fotos figcaption b{color:var(--ink);font-weight:600}
+.fotos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:16px}
+.fotos figure{margin:0;grid-column:span 2}
+.fotos figure:nth-child(1),.fotos figure:nth-child(2){grid-column:span 3}
+.fotos img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.pats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pats div{aspect-ratio:16/9;background-size:cover;background-position:center}
+.sub{margin:72px 0 24px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+/* motion */
+.mo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mo figure{margin:0}
+.mo video{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--abissal)}
+.mo figcaption{font-size:15px;color:#9FB0CF;margin-top:8px}
+.mo figcaption b{color:#fff;font-weight:600}
+.tok{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px;border-top:1px solid rgba(255,255,255,.18);padding-top:24px}
+.tok b{display:block;font-size:32px;font-weight:800;font-variant-numeric:tabular-nums}
+.tok span{color:#9FB0CF;font-size:15px}
+/* aplicações */
+.apps{columns:3;column-gap:16px}
+.apps figure{margin:0 0 16px;break-inside:avoid;overflow:hidden;background:#EEF0F2;position:relative;box-shadow:0 0 0 1px var(--nevoa)}
+.apps img{width:100%;height:auto;transition:transform .6s var(--ease)}
+.apps figure:hover img{transform:scale(1.03)}
+.apps figcaption{position:absolute;left:0;bottom:0;background:rgba(3,8,20,.82);color:#fff;font-size:14px;padding:6px 10px}
+/* templates */
+.slides{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.slides img{width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 1px 0 var(--nevoa),0 0 0 1px var(--nevoa)}
+/* arquivos */
+.dl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+@media(max-width:1100px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}.dl .card:first-child{grid-column:span 2}}
+.card{display:grid;grid-template-rows:auto 1fr auto;background:#fff;border:1px solid var(--nevoa);transition:border-color .16s,transform .16s var(--ease)}
+.card:hover{border-color:var(--cobalto);transform:translateY(-2px)}
+.card .pv{aspect-ratio:16/9;background:var(--navy) center/cover no-repeat;display:grid;place-items:center}
+.card .pv img{max-width:62%;max-height:52%}
+.card .tx{padding:18px 18px 8px}
+.card .tx p{font-size:15px;color:var(--grafite);margin-top:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--texto2);margin-top:12px;font-variant-numeric:tabular-nums}
+.card .btn{margin:12px 18px 18px;justify-self:start}
+.files{margin:12px 18px 18px}
+.files summary{list-style:none;margin:0}
+.files summary::-webkit-details-marker{display:none}
+.files ul{list-style:none;margin:12px 0 0;padding:0;max-height:220px;overflow:auto;border-top:1px solid var(--nevoa)}
+.files li a{display:block;padding:8px 0;font-size:15px;border-bottom:1px solid var(--nevoa);text-decoration:none}
+.files li a:hover{text-decoration:underline}
+.int{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;border-top:2px solid var(--ink);padding-top:28px}
+.int ul{list-style:none;margin:0;padding:0}
+.int li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding-block:14px;border-bottom:1px solid var(--nevoa)}
+.int li small{display:block;color:var(--texto2);font-size:15px}
+.tag{align-self:start;font-size:13px;font-weight:600;padding:4px 8px;background:var(--gelo);color:var(--cobalto);white-space:nowrap}
+.tag.r{background:#FDECE8;color:#A3260E}
+footer{background:var(--abissal);color:#9FB0CF;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+footer img{height:28px}
+@media(max-width:900px){.head,.int{grid-template-columns:1fr}.lab{grid-template-columns:1fr}.ctrl{border-right:0;border-bottom:1px solid var(--nevoa)}.r3,.slides{grid-template-columns:repeat(2,minmax(0,1fr))}.rules{grid-template-columns:1fr;gap:28px}.tok{grid-template-columns:repeat(2,minmax(0,1fr))}.apps{columns:2}}
+@media(max-width:600px){.logos,.grads,.pats,.mo{grid-template-columns:1fr}.prim{grid-template-columns:repeat(2,minmax(0,1fr));min-height:0}.prim .sw{min-height:170px}.ess{grid-template-columns:1fr;gap:28px}.ess i{display:none}.fotos figure,.fotos figure:nth-child(1),.fotos figure:nth-child(2){grid-column:span 6}.weights div{grid-template-columns:1fr;gap:2px}.hero .bg{inset:0 -40% 30% 0;opacity:.55}.hero::after{background:linear-gradient(0deg,var(--navy) 45%,rgba(7,26,61,.2))}.dl{grid-template-columns:1fr}.dl .card:first-child{grid-column:auto}.nav img{height:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.hero .bg{transform:none!important}}
+</style>
+
+<nav class="nav" aria-label="Seções">
+  <div class="in">
+    <a href="#visao" aria-label="Tridente.AG, início" style="padding:0"><img src="assets/logo/tridente-logo-branco.svg" alt="Tridente.AG"></a>
+    <ul>
+      <li><a href="#visao">Visão geral</a></li>
+      <li><a href="#logotipo">Logotipo</a></li>
+      <li><a href="#cores">Cores</a></li>
+      <li><a href="#tipografia">Tipografia</a></li>
+      <li><a href="#universo">Universo visual</a></li>
+      <li><a href="#motion">Motion</a></li>
+      <li><a href="#aplicacoes">Aplicações</a></li>
+      <li><a href="#templates">Templates</a></li>
+      <li><a href="#arquivos">Downloads</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero band" id="visao">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="in">
+    <p style="color:var(--ciano);font-weight:600;margin-bottom:20px">Tridente.AG Brand Studio</p>
+    <h1>Inteligência que conecta.</h1>
+    <p class="lede">O sistema visual da Tridente.AG em um só lugar: as regras do logotipo, as cores, a tipografia própria, o universo 3D e os arquivos para usar a marca do jeito certo.</p>
+    <div class="acts">
+      <a class="btn" href="downloads/Tridente_Brand_Book_v2.1.pdf">Abrir o Brand Book</a>
+      <a class="btn ghost" href="#logotipo">Explorar o sistema</a>
+    </div>
+    <div class="facts">
+      <div><b>15</b><span>capítulos no Brand Book</span></div>
+      <div><b>9</b><span>pesos da TRI Sans, fonte própria</span></div>
+      <div><b>39</b><span>layouts de apresentação</span></div>
+      <div><b>8</b><span>renders 3D oficiais</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="in">
+    <div class="head"><h2>Três forças que sobem juntas.</h2><p class="lede">O símbolo conta a história da marca: três hastes paralelas, de mesma largura e mesmo espaçamento. A central lidera por meio módulo. Tudo no sistema nasce dessa geometria.</p></div>
+    <div class="ess">
+      <div><i></i><h3>Estratégia</h3><p>Dados que dão direção.</p></div>
+      <div><i></i><h3>Criatividade</h3><p>Pessoas e comunicação.</p></div>
+      <div><i></i><h3>Tecnologia</h3><p>Inteligência e escala.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band gelo" id="logotipo">
+  <div class="in">
+    <div class="head"><h2>Logotipo</h2><p class="lede">Preservado integralmente: nunca redesenhado, recolorido ou deformado. Use sempre os arquivos vetoriais oficiais.</p></div>
+    <div class="logos">
+      <figure><div class="tile" style="background:#fff"><img src="assets/logo/tridente-logo-original.svg" alt="Logotipo horizontal colorido"></div><figcaption>Horizontal colorido, versão preferencial em fundos claros</figcaption></figure>
+      <figure><div class="tile" style="background:#fff"><img src="assets/logo/tridente-logo-preto.svg" alt="Logotipo horizontal escuro"></div><figcaption>Horizontal escuro, impressão em uma cor</figcaption></figure>
+      <figure><div class="tile" style="background:var(--navy)"><img src="assets/logo/tridente-logo-branco.svg" alt="Logotipo horizontal branco"></div><figcaption>Horizontal branco, fundos escuros e imagens</figcaption></figure>
+      <figure><div class="tile" style="background:#fff"><img src="assets/logo/tridente-logo-vertical-original.svg" alt="Logotipo vertical colorido"></div><figcaption>Vertical colorido, espaços quadrados</figcaption></figure>
+      <figure><div class="tile" style="background:#fff"><img src="assets/logo/tridente-logo-vertical-preto.svg" alt="Logotipo vertical escuro"></div><figcaption>Vertical escuro</figcaption></figure>
+      <figure><div class="tile" style="background:var(--abissal)"><img src="assets/logo/tridente-logo-vertical-branco.svg" alt="Logotipo vertical branco"></div><figcaption>Vertical branco</figcaption></figure>
+    </div>
+    <div class="rules">
+      <div><h3>Área de proteção</h3><p>X = altura do símbolo ÷ 4, livre em todos os lados. Nenhum texto, imagem ou borda invade esse espaço.</p></div>
+      <div><h3>Tamanho mínimo</h3><p>Horizontal: 100 px no digital, 25 mm no impresso. Abaixo disso, use só o símbolo oficial (mínimo 20 px ou 6 mm).</p></div>
+      <div><h3>Nunca</h3><ul><li>distorcer, rotacionar ou recolorir</li><li>aplicar sombra, brilho ou efeito</li><li>usar sobre fundo poluído ou reduzir a opacidade</li><li>recriar o logotipo com IA</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cores">
+  <div class="in">
+    <div class="head"><h2>Cores</h2><p class="lede">Quatro cores oficiais extraídas do logotipo, sustentadas por azuis profundos e neutros editoriais. Clique em uma cor para copiar o HEX.</p></div>
+    <div class="prim" id="prim"></div>
+    <div class="sec" id="sec"></div>
+    <div class="grads">
+      <div><div style="background:linear-gradient(180deg,#00D8DA,#0589F8)"></div><p><b>Frio oficial</b>, das hastes: Turquesa → Azul. Divisórias e destaque de dados.</p></div>
+      <div><div style="background:linear-gradient(90deg,#D73616,#F39321 55%)"></div><p><b>Quente oficial</b>, da moldura: Vermelho → Laranja. Só acentos; nunca na mesma área que o frio.</p></div>
+      <div><div style="background:linear-gradient(160deg,#030814,#071A3D 60%,#0D2F6E)"></div><p><b>Abissal profundo</b>: fundos escuros de campanhas, motion e 3D.</p></div>
+    </div>
+    <div class="prop">
+      <div><div class="bar"><span style="flex:70;background:#FAFAF8;box-shadow:inset 0 0 0 1px var(--nevoa)"></span><span style="flex:20;background:#1B1C1E"></span><span style="flex:8;background:#0589F8"></span><span style="flex:2;background:#F39321"></span></div><p><b>Essencial (claro):</b> 70% Papel e Branco, 20% Preto e Grafite, 8% Azul e Navy, 2% acento quente.</p></div>
+      <div><div class="bar"><span style="flex:60;background:#071A3D"></span><span style="flex:25;background:linear-gradient(90deg,#0589F8,#00D8DA)"></span><span style="flex:10;background:#fff;box-shadow:inset 0 0 0 1px var(--nevoa)"></span><span style="flex:5;background:#F39321"></span></div><p><b>Profundo (escuro):</b> 60% Abissal e Navy, 25% azuis e Turquesa, 10% branco tipográfico, até 5% quente.</p></div>
+    </div>
+    <p class="note" style="margin-top:32px">Contraste: o Azul oficial não é cor de texto pequeno sobre branco (3,5:1). Para links e ações em fundo claro use Cobalto (5,9:1). CMYK é referência sujeita à validação gráfica com prova de cor. Pantone ainda não definido: será escolhido após prova física.</p>
+  </div>
+</section>
+
+<section class="band gelo" id="tipografia">
+  <div class="in">
+    <div class="head"><h2>TRI Sans</h2><p class="lede">A fonte própria da marca: geométrica, de altura-x generosa, com superelipses no lugar de círculos e cortes de 45° herdados do símbolo. Nove pesos e versão variável. Experimente abaixo.</p></div>
+    <div class="lab">
+      <div class="ctrl">
+        <label for="t-txt">Texto<textarea id="t-txt">Dados viram direção.</textarea></label>
+        <div class="chips" id="t-pre" role="group" aria-label="Textos prontos"></div>
+        <label for="t-w"><span>Peso <output id="o-w">800</output></span><input id="t-w" type="range" min="100" max="900" step="1" value="800"></label>
+        <label for="t-s"><span>Tamanho <output id="o-s">96 px</output></span><input id="t-s" type="range" min="14" max="220" step="1" value="96"></label>
+        <label for="t-k"><span>Espacejamento <output id="o-k">−2,5%</output></span><input id="t-k" type="range" min="-8" max="20" step=".5" value="-2.5"></label>
+        <label for="t-l"><span>Entrelinha <output id="o-l">1,00</output></span><input id="t-l" type="range" min=".8" max="1.8" step=".02" value="1"></label>
+        <label for="t-c">Cores<select id="t-c"></select></label>
+      </div>
+      <div class="stage" id="stage"><p id="t-out"></p></div>
+    </div>
+    <div class="weights" id="weights"></div>
+    <div class="gtabs chips" id="g-tabs" role="group" aria-label="Conjunto de caracteres"></div>
+    <div class="glyphs" id="glyphs" aria-label="Caracteres da TRI Sans"></div>
+    <p class="note" style="margin-top:24px">A TRI Sans é proprietária e de uso interno. Os arquivos de instalação estão no kit interno da marca, não neste portal.</p>
+  </div>
+</section>
+
+<section class="band" id="universo">
+  <div class="in">
+    <div class="head"><h2>Universo visual</h2><p class="lede">O símbolo ganha matéria em laca, acetinado e metal, sempre nas cores oficiais. A liberdade está na luz, na câmera e na composição, nunca em brilhos decorativos.</p></div>
+    <div class="r3" id="r3"></div>
+    <div class="sub"><h3 style="font-size:32px">Fotografia</h3><p class="note">Pessoas pensando, não posando. Arquitetura, vidro, água e luz como metáfora das três hastes. Imagens geradas por IA como direção: as pessoas não são reais. Em comunicação institucional de pessoas, use produção própria.</p></div>
+    <div class="fotos" id="fotos"></div>
+    <div class="sub"><h3 style="font-size:32px">Patterns</h3><p class="note">Três texturas derivadas do Sistema Vetor. Fundo de apoio, nunca atrás de texto longo.</p></div>
+    <div class="pats">
+      <div role="img" aria-label="Pattern campo de vetores" style="background-image:url('assets/pattern/PAT_campo_de_vetores_navy.svg')"></div>
+      <div role="img" aria-label="Pattern cortes a 45 graus" style="background-image:url('assets/pattern/PAT_cortes_45_navy.svg')"></div>
+      <div role="img" aria-label="Pattern trama convergente" style="background-image:url('assets/pattern/PAT_trama_convergente_navy.svg')"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band abis" id="motion">
+  <div class="in">
+    <div class="head"><h2>Motion</h2><p class="lede">Ascensão e convergência: tudo nasce de baixo e sobe, os vetores se alinham em um único ponto. O logotipo só recebe movimentos rígidos; nunca gira nem se deforma.</p></div>
+    <div class="mo">
+      <figure><video src="assets/motion/assinatura.mp4" muted loop playsinline preload="metadata" data-auto aria-label="Assinatura animada"></video><figcaption><b>Assinatura animada.</b> As hastes sobem, a moldura fecha, o nome entra.</figcaption></figure>
+      <figure><video src="assets/motion/turntable.mp4" muted loop playsinline preload="metadata" data-auto aria-label="Símbolo 3D em rotação"></video><figcaption><b>Símbolo 3D.</b> Rotação lenta para aberturas e telões.</figcaption></figure>
+      <figure><video src="assets/motion/corte45.mp4" muted loop playsinline preload="metadata" data-auto aria-label="Transição corte 45 graus"></video><figcaption><b>Transição Corte 45°.</b> Troca de cena em diagonal.</figcaption></figure>
+      <figure><video src="assets/motion/tipografia.mp4" muted loop playsinline preload="metadata" data-auto aria-label="Tipografia animada"></video><figcaption><b>Tipografia ascendente.</b> Palavras sobem em sequência.</figcaption></figure>
+    </div>
+    <div class="tok">
+      <div><b>160 ms</b><span>microinterações</span></div>
+      <div><b>240 ms</b><span>interface</span></div>
+      <div><b>480 ms</b><span>transições</span></div>
+      <div><b>1,6–2,4 s</b><span>assinatura</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="aplicacoes">
+  <div class="in">
+    <div class="head"><h2>Aplicações</h2><p class="lede">O sistema em uso real: tipografia protagonista, cor com intenção e o símbolo em matéria nas peças de impacto.</p></div>
+    <div class="apps" id="apps"></div>
+  </div>
+</section>
+
+<section class="band gelo" id="templates">
+  <div class="in">
+    <div class="head"><h2>Templates</h2><p class="lede">Uma biblioteca mestre com 39 layouts editáveis em PowerPoint 16:9, em versões clara e escura: capas, divisórias, estratégia, dados, gráficos nativos, tabelas, cronogramas, cases e resultados. Mais três apresentações prontas.</p></div>
+    <div class="slides" id="slides"></div>
+    <p class="note" style="margin-top:24px">Os arquivos PPTX ficam no kit interno, porque dependem da TRI Sans instalada. Comece sempre pelo template, nunca por uma página em branco.</p>
+  </div>
+</section>
+
+<section class="band" id="arquivos">
+  <div class="in">
+    <div class="head"><h2>Downloads</h2><p class="lede">Arquivos públicos para parceiros, fornecedores e imprensa. Fonte, templates editáveis e fontes 3D ficam no ambiente interno.</p></div>
+    <div class="dl" id="dl"></div>
+    <div class="int">
+      <div><h3>Ambiente interno</h3><p class="note" style="margin-top:10px">Material proprietário ou de produção. Disponível para a equipe Tridente.AG no kit interno, com acesso controlado. Solicite à equipe de marca.</p></div>
+      <ul id="int"></ul>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:40px">
+  <div class="in">
+    <img src="assets/logo/tridente-logo-branco.svg" alt="Tridente.AG">
+    <p>Brand Studio, identidade v2.1, dezembro de 2026. Identidade aprovada pelo Diretor de Criação.</p>
+  </div>
+</footer>
+<div class="copied" id="copied" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+// cores (03_CORES/tridente_cores.json)
+const prim = [["Turquesa","#00D8DA","0 216 218","64 0 24 0","#031027"],["Azul","#0589F8","5 137 248","77 45 0 0","#fff"],["Vermelho","#D73616","215 54 22","7 90 99 1","#fff"],["Laranja","#F39321","243 147 33","1 50 91 0","#1B1C1E"]];
+const sec = [["Navy Profundo","#071A3D","7 26 61","#fff"],["Abissal","#030814","3 8 20","#fff"],["Azul Noturno","#0D2F6E","13 47 110","#fff"],["Cobalto","#1F5BD8","31 91 216","#fff"],["Ciano Luz","#7EF0F2","126 240 242","#031027"],["Gelo","#E9F8FB","233 248 251","#1B1C1E"],["Papel","#FAFAF8","250 250 248","#1B1C1E"],["Névoa","#DDE2E7","221 226 231","#1B1C1E"],["Cinza texto","#666A70","102 106 112","#fff"],["Grafite","#3A3E45","58 62 69","#fff"],["Preto logo","#1B1C1E","27 28 30","#fff"],["Âmbar","#FFB547","255 181 71","#1B1C1E"]];
+$("#prim").innerHTML = prim.map(([n,h,r,c,t]) => `<button class="sw" style="--b:${h};--c:${t}" data-hex="${h}" aria-label="Copiar ${n} ${h}"><b>${n}</b><small>${h}<br>RGB ${r}<br>CMYK ${c}*</small></button>`).join("");
+$("#sec").innerHTML = sec.map(([n,h,r,t]) => `<button class="sw" style="--b:${h};--c:${t};${h==="#FAFAF8"||h==="#E9F8FB"?"box-shadow:inset 0 0 0 1px #DDE2E7":""}" data-hex="${h}" aria-label="Copiar ${n} ${h}"><b>${n}</b><small>${h}<br>RGB ${r}</small></button>`).join("");
+const toast = $("#copied"); let tt;
+const say = m => { toast.textContent = m; toast.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("on"), 1600); };
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-hex]"); if (!b) return;
+  const h = b.dataset.hex;
+  (navigator.clipboard ? navigator.clipboard.writeText(h) : Promise.reject()).then(() => say(`${h} copiado`), () => say(h));
+});
+
+// laboratório tipográfico
+const PRE = [["Manifesto","Dados viram direção."],["Título","Inteligência que conecta estratégia, criatividade e tecnologia."],["Números","R$ 1.284.930,00\n+38% · 6,42× · 2027"],["Acentos","Ação, edição e atenção: ÁÉÍÓÚ ÂÊÔ ÃÕ Ç."],["Pangrama","Jovem craque belga prediz fama já, xô!"]];
+const CORES = [["Preto sobre Papel","#1B1C1E","#FAFAF8"],["Branco sobre Navy","#FFFFFF","#071A3D"],["Turquesa sobre Abissal","#00D8DA","#030814"],["Navy sobre Gelo","#071A3D","#E9F8FB"],["Cobalto sobre Branco","#1F5BD8","#FFFFFF"],["Branco sobre Azul","#FFFFFF","#0589F8"]];
+const L = { txt:$("#t-txt"), w:$("#t-w"), s:$("#t-s"), k:$("#t-k"), l:$("#t-l"), c:$("#t-c"), out:$("#t-out"), st:$("#stage") };
+L.c.innerHTML = CORES.map(([n],i) => `<option value="${i}">${n}</option>`).join("");
+$("#t-pre").innerHTML = PRE.map(([n],i) => `<button type="button" data-p="${i}" aria-pressed="${i===0}">${n}</button>`).join("");
+const fmt = (v,d) => v.toFixed(d).replace(".",",").replace("-","−");
+function upd(){
+  const w=+L.w.value, s=+L.s.value, k=+L.k.value, l=+L.l.value, [,fg,bg]=CORES[+L.c.value];
+  Object.assign(L.out.style,{fontWeight:w,fontSize:`min(${s}px, 14vw)`,letterSpacing:(k/100)+"em",lineHeight:l});
+  L.out.textContent = L.txt.value || " ";
+  L.st.style.background = bg; L.st.style.color = fg;
+  $("#o-w").textContent = w; $("#o-s").textContent = s+" px"; $("#o-k").textContent = fmt(k,1)+"%"; $("#o-l").textContent = fmt(l,2);
+}
+[L.txt,L.w,L.s,L.k,L.l,L.c].forEach(el => el.addEventListener("input", upd));
+$("#t-pre").addEventListener("click", e => {
+  const b = e.target.closest("[data-p]"); if (!b) return;
+  $("#t-pre").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x===b));
+  const i=+b.dataset.p; L.txt.value = PRE[i][1];
+  if (i===1){ L.s.value=56; L.w.value=700; L.l.value=1.05; } else if (i===2){ L.s.value=72; L.w.value=600; L.l.value=1.1; } else if (i===4){ L.s.value=48; L.w.value=400; L.l.value=1.2; } else { L.s.value=96; L.w.value=800; L.l.value=1; }
+  upd();
+});
+upd();
+
+const W9 = [[100,"Thin"],[200,"ExtraLight"],[300,"Light"],[400,"Regular"],[500,"Medium"],[600,"SemiBold"],[700,"Bold"],[800,"ExtraBold"],[900,"Black"]];
+$("#weights").innerHTML = W9.map(([w,n]) => `<div><small>${w} ${n}</small><span style="font-weight:${w}">Inteligência que conecta</span></div>`).join("");
+const SETS = [["Maiúsculas","ABCDEFGHIJKLMNOPQRSTUVWXYZ"],["Minúsculas","abcdefghijklmnopqrstuvwxyz"],["Numerais","0123456789%$€£¥+−×÷=<>"],["Acentos","ÁÀÂÃÄÇÉÊÍÓÔÕÚÜáàâãäçéêíóôõúü"],["Especiais","&@#*?!¿¡()[]{}/\\|\"'“”‘’«»—–-_.,:;…•·→↗"]];
+$("#g-tabs").innerHTML = SETS.map(([n],i) => `<button type="button" data-g="${i}" aria-pressed="${i===0}">${n}</button>`).join("");
+const showG = i => { $("#glyphs").innerHTML = [...SETS[i][1]].map(c => `<span>${esc(c)}</span>`).join(""); };
+$("#g-tabs").addEventListener("click", e => { const b=e.target.closest("[data-g]"); if(!b) return; $("#g-tabs").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); showG(+b.dataset.g); });
+showG(0);
+
+// universo 3D e fotografia
+const R3 = [["Simbolo_Claro","Institucional","símbolo em fundo claro","cl"],["Simbolo_Navy","Institucional","símbolo em fundo Navy",""],["Capa_Laminas_Claro","Apresentações","capa clara com lâminas","cl"],["Laminas_Ascendentes","Apresentações","lâminas ascendentes","cl"],["Fundo_Laminas_45_Navy","Backgrounds","lâminas a 45° sobre Navy",""],["Story_Laminas_9x16","Campanhas","formato vertical 9:16",""],["Simbolo_Laca_Transparente","Transparente","laca, fundo transparente","tp"],["Simbolo_Metal_Transparente","Transparente","metal, fundo transparente","tp"]];
+$("#r3").innerHTML = R3.map(([f,p,d,c]) => `<figure><div class="im ${c}"><img loading="lazy" src="assets/3d/Tridente_3D_${f}.webp" alt="Render 3D ${d}"></div><figcaption><b>${p}</b>, ${d}</figcaption></figure>`).join("");
+const FO = [["A_CONC-02","Conceitual","luz que se divide em turquesa e azul"],["A_CONC-01","Conceitual","três verticais na água"],["A_CONC-03","Conceitual","o ângulo de 45° na arquitetura"],["A_INST-03","Institucional","verticais e equipe em escala humana"],["A_EDIT-04","Editorial","processo, trabalho real"],["A_INST-04","Institucional","pessoas concentradas"],["A_CONC-04","Conceitual","onda líquida sobre preto"]];
+$("#fotos").innerHTML = FO.map(([f,p,d]) => `<figure><img loading="lazy" src="assets/foto/Tridente_Foto_${f}.webp" alt="Fotografia ${p.toLowerCase()}: ${d}"><figcaption><b>${p}</b>, ${d}</figcaption></figure>`).join("");
+
+// aplicações e templates
+const AP = [["telao","Telão de evento"],["proposta","Capa de proposta A4"],["cartao","Cartão de visitas"],["outdoor","Outdoor 9 × 3 m"],["story","Story"],["site","Site institucional"],["ig_dados","Post de dados"],["camiseta","Camiseta"],["dashboard","Painel Media Studio"],["poster","Pôster A2"],["ig_evento","Post de evento"],["timbrado","Papel timbrado"]];
+$("#apps").innerHTML = AP.map(([f,n]) => `<figure><img loading="lazy" src="assets/apps/${f}.webp" alt="${n}"><figcaption>${n}</figcaption></figure>`).join("");
+const SL = [[1,"Capa clara"],[3,"Capa escura"],[6,"Divisória clara"],[8,"Divisória escura"],[9,"Contexto"],[11,"Análise SWOT"],[15,"Key visual"],[20,"Gráfico de colunas"],[24,"Participação"],[29,"Cronograma"],[34,"Indicadores, versão escura"],[39,"Encerramento escuro"]];
+$("#slides").innerHTML = SL.map(([n,d]) => `<img loading="lazy" src="assets/slides/slide_${String(n).padStart(2,"0")}.webp" alt="Layout ${d}">`).join("");
+
+// downloads públicos
+const LG = ["original","preto","branco"];
+const DL = [
+  ["Brand Book","15 capítulos: essência, logotipo, cores, tipografia, sistema gráfico, 3D, fotografia, motion, aplicações e diretrizes.","PDF","5,9 MB",[["Abrir PDF","downloads/Tridente_Brand_Book_v2.1.pdf"]],"url(assets/dl/brandbook.webp)"],
+  ["Guia rápido","As 24 páginas essenciais para consulta no dia a dia.","PDF","2,7 MB",[["Abrir PDF","downloads/Tridente_Guia_Rapido_v2.1.pdf"]],"url(assets/dl/guia.webp)"],
+  ["Logotipos","Horizontal e vertical, nas versões colorida, escura e branca. SVG para tudo; PNG transparente em alta.","SVG, PNG","até 0,2 MB cada",
+    [...LG.map(v => [`Horizontal ${v} SVG`,`downloads/logos/tridente-logo-${v}.svg`]), ...LG.map(v => [`Horizontal ${v} PNG`,`downloads/logos/tridente-logo-${v}_2400px.png`]), ...LG.map(v => [`Vertical ${v} SVG`,`downloads/logos/tridente-logo-vertical-${v}.svg`]), ...LG.map(v => [`Vertical ${v} PNG`,`downloads/logos/tridente-logo-vertical-${v}_2048px.png`])],"","assets/logo/tridente-logo-branco.svg"],
+  ["Paleta de cores","Valores oficiais em CSS e JSON (HEX, RGB, CMYK de referência) e a matriz de contraste.","CSS, JSON","< 20 KB",[["Cores CSS","downloads/paleta/tridente_cores.css"],["Cores JSON","downloads/paleta/tridente_cores.json"],["Contraste JSON","downloads/paleta/matriz_contraste_wcag.json"]],"linear-gradient(90deg,#00D8DA 25%,#0589F8 25% 50%,#D73616 50% 75%,#F39321 75%)"],
+  ["Patterns","Os três patterns oficiais em quatro cores, vetoriais e repetíveis.","SVG","< 40 KB cada",["campo_de_vetores","cortes_45","trama_convergente"].flatMap(n => ["essential","navy","abissal","gelo"].map(c => [`${n.replaceAll("_"," ")} · ${c}`,`downloads/patterns/PAT_${n}_${c}.svg`])),"url(assets/pattern/PAT_campo_de_vetores_navy.svg)"]];
+$("#dl").innerHTML = DL.map(([n,d,f,t,ls,bg,ic]) => `<article class="card"><div class="pv" style="background-image:${bg||"none"}">${ic?`<img src="${ic}" alt="">`:""}</div><div class="tx"><h3>${n}</h3><p>${d}</p><div class="meta"><span>${f}</span><span>${t}</span><span>versão 2.1</span></div></div>${ls.length===1?`<a class="btn" href="${ls[0][1]}">${ls[0][0]}</a>`:`<details class="files"><summary class="btn">Ver ${ls.length} arquivos</summary><ul>${ls.map(([l,h]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></details>`}</article>`).join("");
+const IN = [["TRI Sans 2.1","OTF, TTF, variável e WOFF2, com licença e instruções","Interno"],["Templates PowerPoint e Word","Template Mestre com 39 layouts e três apresentações prontas","Interno"],["Kit Media Studio","Tokens, componentes, layouts e modos de automação","Interno"],["Assets 3D e motion de produção","Renders em alta, cenas Blender, vídeos com alfa, Lottie","Interno"],["Relatórios técnicos","Curadoria, validação da fonte, licenças","Restrito"]];
+$("#int").innerHTML = IN.map(([n,d,t]) => `<li><div><b>${n}</b><small>${d}</small></div><span class="tag ${t==="Restrito"?"r":""}">${t}</span></li>`).join("");
+
+// navegação ativa, parallax do topo, vídeos só quando visíveis
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const links = [...document.querySelectorAll(".nav ul a")];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.setAttribute("aria-current", a.getAttribute("href")==="#"+e.target.id)); }), { rootMargin:"-45% 0px -50% 0px" });
+document.querySelectorAll("#visao,section[id]").forEach(s => io.observe(s));
+const vio = new IntersectionObserver(es => es.forEach(e => { const v=e.target; if (e.isIntersecting && !reduce) v.play().catch(()=>{}); else v.pause(); }), { threshold:.35 });
+document.querySelectorAll("video[data-auto]").forEach(v => { if (reduce) v.controls = true; vio.observe(v); });
+const bg = $(".hero .bg"); let tick = false;
+if (!reduce) addEventListener("scroll", () => { if (tick) return; tick = true; requestAnimationFrame(() => { const y=Math.min(scrollY,900); bg.style.transform=`translate3d(0,${y*.18}px,0) scale(${1+y*.00008})`; tick=false; }); }, { passive:true });
+}
+</script>
+
+</html>

@@ -1,0 +1,844 @@
+{
+  "versao": "2.0-proposta",
+  "fonte_cmyk": "ICC sRGB→Coated FOGRA39 / Uncoated FOGRA29, intenção colorimétrica relativa + BPC (Pillow/LittleCMS). APROXIMADO — validar em prova.",
+  "pantone": "Nenhuma equivalência Pantone foi verificada. Consultar Pantone Connect / guia físico Formula Guide e aprovar em prova.",
+  "cores": [
+    {
+      "id": "turquesa",
+      "nome": "Turquesa",
+      "hex": "#00D8DA",
+      "rgb": [
+        0,
+        216,
+        218
+      ],
+      "cmyk_coated_fogra39": [
+        64,
+        0,
+        24,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        63,
+        0,
+        20,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "primaria",
+      "origem": "oficial",
+      "uso": "Destaques, energia, luz em fundos escuros, topo do degradê frio",
+      "contraste_branco": 1.77,
+      "contraste_preto_logo": 9.61,
+      "contraste_navy": 9.67
+    },
+    {
+      "id": "azul",
+      "nome": "Azul (Azul Elétrico)",
+      "hex": "#0589F8",
+      "rgb": [
+        5,
+        137,
+        248
+      ],
+      "cmyk_coated_fogra39": [
+        77,
+        45,
+        0,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        83,
+        44,
+        0,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "primaria",
+      "origem": "oficial",
+      "uso": "Cor-assinatura de dados e identidade; base do degradê frio",
+      "contraste_branco": 3.54,
+      "contraste_preto_logo": 4.82,
+      "contraste_navy": 4.85
+    },
+    {
+      "id": "vermelho",
+      "nome": "Vermelho",
+      "hex": "#D73616",
+      "rgb": [
+        215,
+        54,
+        22
+      ],
+      "cmyk_coated_fogra39": [
+        7,
+        90,
+        99,
+        1
+      ],
+      "cmyk_uncoated_fogra29": [
+        4,
+        92,
+        100,
+        1
+      ],
+      "pantone": "a verificar",
+      "grupo": "primaria",
+      "origem": "oficial",
+      "uso": "Ênfase pontual; início do degradê quente (moldura)",
+      "contraste_branco": 4.74,
+      "contraste_preto_logo": 3.6,
+      "contraste_navy": 3.62
+    },
+    {
+      "id": "laranja",
+      "nome": "Laranja",
+      "hex": "#F39321",
+      "rgb": [
+        243,
+        147,
+        33
+      ],
+      "cmyk_coated_fogra39": [
+        1,
+        50,
+        91,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        0,
+        44,
+        98,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "primaria",
+      "origem": "oficial",
+      "uso": "Calor e chamadas; degradê quente",
+      "contraste_branco": 2.33,
+      "contraste_preto_logo": 7.31,
+      "contraste_navy": 7.36
+    },
+    {
+      "id": "navy",
+      "nome": "Navy Profundo",
+      "hex": "#071A3D",
+      "rgb": [
+        7,
+        26,
+        61
+      ],
+      "cmyk_coated_fogra39": [
+        100,
+        91,
+        45,
+        54
+      ],
+      "cmyk_uncoated_fogra29": [
+        100,
+        85,
+        41,
+        49
+      ],
+      "pantone": "a verificar",
+      "grupo": "secundaria",
+      "origem": "nova",
+      "uso": "Azul profundo institucional; fundos de impacto do Essential",
+      "contraste_branco": 17.15,
+      "contraste_preto_logo": 1.01,
+      "contraste_navy": 1.0
+    },
+    {
+      "id": "abissal",
+      "nome": "Abissal",
+      "hex": "#030814",
+      "rgb": [
+        3,
+        8,
+        20
+      ],
+      "cmyk_coated_fogra39": [
+        93,
+        82,
+        57,
+        87
+      ],
+      "cmyk_uncoated_fogra29": [
+        95,
+        74,
+        47,
+        79
+      ],
+      "pantone": "a verificar",
+      "grupo": "secundaria",
+      "origem": "nova",
+      "uso": "Fundo mais profundo do território Liquid/Motion",
+      "contraste_branco": 20.02,
+      "contraste_preto_logo": 1.17,
+      "contraste_navy": 1.17
+    },
+    {
+      "id": "noturno",
+      "nome": "Azul Noturno",
+      "hex": "#0D2F6E",
+      "rgb": [
+        13,
+        47,
+        110
+      ],
+      "cmyk_coated_fogra39": [
+        100,
+        87,
+        31,
+        14
+      ],
+      "cmyk_uncoated_fogra29": [
+        100,
+        84,
+        33,
+        13
+      ],
+      "pantone": "a verificar",
+      "grupo": "secundaria",
+      "origem": "nova",
+      "uso": "Camadas intermediárias, cards em fundo navy",
+      "contraste_branco": 12.74,
+      "contraste_preto_logo": 1.34,
+      "contraste_navy": 1.35
+    },
+    {
+      "id": "cobalto",
+      "nome": "Cobalto",
+      "hex": "#1F5BD8",
+      "rgb": [
+        31,
+        91,
+        216
+      ],
+      "cmyk_coated_fogra39": [
+        86,
+        65,
+        0,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        92,
+        66,
+        0,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "secundaria",
+      "origem": "nova",
+      "uso": "Ponte Navy↔Azul; links e ações em fundo claro (AA)",
+      "contraste_branco": 5.92,
+      "contraste_preto_logo": 2.88,
+      "contraste_navy": 2.9
+    },
+    {
+      "id": "ciano_luz",
+      "nome": "Ciano Luz",
+      "hex": "#7EF0F2",
+      "rgb": [
+        126,
+        240,
+        242
+      ],
+      "cmyk_coated_fogra39": [
+        46,
+        0,
+        15,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        42,
+        0,
+        11,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "apoio",
+      "origem": "nova",
+      "uso": "Brilho e realce em fundo escuro; nunca texto sobre claro",
+      "contraste_branco": 1.34,
+      "contraste_preto_logo": 12.7,
+      "contraste_navy": 12.77
+    },
+    {
+      "id": "gelo",
+      "nome": "Gelo",
+      "hex": "#E9F8FB",
+      "rgb": [
+        233,
+        248,
+        251
+      ],
+      "cmyk_coated_fogra39": [
+        10,
+        0,
+        3,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        9,
+        0,
+        2,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "apoio",
+      "origem": "nova",
+      "uso": "Fundo claro frio, áreas de dados",
+      "contraste_branco": 1.09,
+      "contraste_preto_logo": 15.66,
+      "contraste_navy": 15.75
+    },
+    {
+      "id": "ambar",
+      "nome": "Âmbar",
+      "hex": "#FFB547",
+      "rgb": [
+        255,
+        181,
+        71
+      ],
+      "cmyk_coated_fogra39": [
+        0,
+        35,
+        78,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        0,
+        29,
+        78,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "apoio",
+      "origem": "nova",
+      "uso": "Apoio quente (≤5% da área)",
+      "contraste_branco": 1.76,
+      "contraste_preto_logo": 9.71,
+      "contraste_navy": 9.76
+    },
+    {
+      "id": "branco",
+      "nome": "Branco",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cmyk_coated_fogra39": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "oficial",
+      "uso": "Fundos, logotipo negativo",
+      "contraste_branco": 1.0,
+      "contraste_preto_logo": 17.05,
+      "contraste_navy": 17.15
+    },
+    {
+      "id": "papel",
+      "nome": "Papel",
+      "hex": "#FAFAF8",
+      "rgb": [
+        250,
+        250,
+        248
+      ],
+      "cmyk_coated_fogra39": [
+        2,
+        2,
+        4,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        2,
+        2,
+        3,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "nova",
+      "uso": "Fundo editorial do território Essential",
+      "contraste_branco": 1.05,
+      "contraste_preto_logo": 16.32,
+      "contraste_navy": 16.41
+    },
+    {
+      "id": "cinza_claro",
+      "nome": "Cinza claro",
+      "hex": "#F4F5F6",
+      "rgb": [
+        244,
+        245,
+        246
+      ],
+      "cmyk_coated_fogra39": [
+        4,
+        4,
+        4,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        4,
+        4,
+        3,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "oficial",
+      "uso": "Superfícies, fundos de UI",
+      "contraste_branco": 1.09,
+      "contraste_preto_logo": 15.62,
+      "contraste_navy": 15.72
+    },
+    {
+      "id": "nevoa",
+      "nome": "Névoa",
+      "hex": "#DDE2E7",
+      "rgb": [
+        221,
+        226,
+        231
+      ],
+      "cmyk_coated_fogra39": [
+        15,
+        9,
+        8,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        13,
+        8,
+        6,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "nova",
+      "uso": "Divisórias, bordas",
+      "contraste_branco": 1.3,
+      "contraste_preto_logo": 13.08,
+      "contraste_navy": 13.16
+    },
+    {
+      "id": "cinza_medio",
+      "nome": "Cinza médio",
+      "hex": "#B8BDC2",
+      "rgb": [
+        184,
+        189,
+        194
+      ],
+      "cmyk_coated_fogra39": [
+        31,
+        22,
+        20,
+        2
+      ],
+      "cmyk_uncoated_fogra29": [
+        29,
+        20,
+        17,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "oficial",
+      "uso": "Elementos desativados, linhas de grade",
+      "contraste_branco": 1.89,
+      "contraste_preto_logo": 9.01,
+      "contraste_navy": 9.06
+    },
+    {
+      "id": "cinza_texto",
+      "nome": "Cinza texto",
+      "hex": "#666A70",
+      "rgb": [
+        102,
+        106,
+        112
+      ],
+      "cmyk_coated_fogra39": [
+        58,
+        46,
+        41,
+        27
+      ],
+      "cmyk_uncoated_fogra29": [
+        61,
+        52,
+        43,
+        13
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "oficial",
+      "uso": "Texto secundário",
+      "contraste_branco": 5.44,
+      "contraste_preto_logo": 3.13,
+      "contraste_navy": 3.15
+    },
+    {
+      "id": "grafite",
+      "nome": "Grafite",
+      "hex": "#3A3E45",
+      "rgb": [
+        58,
+        62,
+        69
+      ],
+      "cmyk_coated_fogra39": [
+        72,
+        60,
+        50,
+        53
+      ],
+      "cmyk_uncoated_fogra29": [
+        77,
+        70,
+        53,
+        40
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "nova",
+      "uso": "Texto em UI, ícones",
+      "contraste_branco": 10.74,
+      "contraste_preto_logo": 1.59,
+      "contraste_navy": 1.6
+    },
+    {
+      "id": "carvao",
+      "nome": "Carvão",
+      "hex": "#2C2C2C",
+      "rgb": [
+        44,
+        44,
+        44
+      ],
+      "cmyk_coated_fogra39": [
+        69,
+        62,
+        58,
+        71
+      ],
+      "cmyk_uncoated_fogra29": [
+        77,
+        74,
+        60,
+        57
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "oficial",
+      "uso": "Fundos escuros neutros",
+      "contraste_branco": 13.97,
+      "contraste_preto_logo": 1.22,
+      "contraste_navy": 1.23
+    },
+    {
+      "id": "preto_logo",
+      "nome": "Preto logo",
+      "hex": "#1B1C1E",
+      "rgb": [
+        27,
+        28,
+        30
+      ],
+      "cmyk_coated_fogra39": [
+        77,
+        69,
+        60,
+        80
+      ],
+      "cmyk_uncoated_fogra29": [
+        84,
+        77,
+        56,
+        69
+      ],
+      "pantone": "a verificar",
+      "grupo": "neutra",
+      "origem": "oficial",
+      "uso": "Texto principal, logotipo positivo",
+      "contraste_branco": 17.05,
+      "contraste_preto_logo": 1.0,
+      "contraste_navy": 1.01
+    },
+    {
+      "id": "ui_sucesso",
+      "nome": "Sucesso",
+      "hex": "#11966A",
+      "rgb": [
+        17,
+        150,
+        106
+      ],
+      "cmyk_coated_fogra39": [
+        81,
+        15,
+        71,
+        2
+      ],
+      "cmyk_uncoated_fogra29": [
+        81,
+        9,
+        68,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "interface",
+      "origem": "nova",
+      "uso": "Estados de sucesso",
+      "contraste_branco": 3.75,
+      "contraste_preto_logo": 4.54,
+      "contraste_navy": 4.57
+    },
+    {
+      "id": "ui_alerta",
+      "nome": "Alerta",
+      "hex": "#F39321",
+      "rgb": [
+        243,
+        147,
+        33
+      ],
+      "cmyk_coated_fogra39": [
+        1,
+        50,
+        91,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        0,
+        44,
+        98,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "interface",
+      "origem": "oficial (Laranja)",
+      "uso": "Avisos (usar texto Preto sobre ele)",
+      "contraste_branco": 2.33,
+      "contraste_preto_logo": 7.31,
+      "contraste_navy": 7.36
+    },
+    {
+      "id": "ui_erro",
+      "nome": "Erro",
+      "hex": "#C7300F",
+      "rgb": [
+        199,
+        48,
+        15
+      ],
+      "cmyk_coated_fogra39": [
+        15,
+        91,
+        100,
+        5
+      ],
+      "cmyk_uncoated_fogra29": [
+        9,
+        97,
+        100,
+        4
+      ],
+      "pantone": "a verificar",
+      "grupo": "interface",
+      "origem": "nova (derivada do Vermelho, AA)",
+      "uso": "Erros e validação",
+      "contraste_branco": 5.44,
+      "contraste_preto_logo": 3.13,
+      "contraste_navy": 3.15
+    },
+    {
+      "id": "ui_info",
+      "nome": "Informação",
+      "hex": "#1F5BD8",
+      "rgb": [
+        31,
+        91,
+        216
+      ],
+      "cmyk_coated_fogra39": [
+        86,
+        65,
+        0,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        92,
+        66,
+        0,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "interface",
+      "origem": "nova (Cobalto)",
+      "uso": "Informação e links",
+      "contraste_branco": 5.92,
+      "contraste_preto_logo": 2.88,
+      "contraste_navy": 2.9
+    },
+    {
+      "id": "ui_foco",
+      "nome": "Foco",
+      "hex": "#00D8DA",
+      "rgb": [
+        0,
+        216,
+        218
+      ],
+      "cmyk_coated_fogra39": [
+        64,
+        0,
+        24,
+        0
+      ],
+      "cmyk_uncoated_fogra29": [
+        63,
+        0,
+        20,
+        0
+      ],
+      "pantone": "a verificar",
+      "grupo": "interface",
+      "origem": "oficial (Turquesa)",
+      "uso": "Anel de foco acessível (2px + offset)",
+      "contraste_branco": 1.77,
+      "contraste_preto_logo": 9.61,
+      "contraste_navy": 9.67
+    }
+  ],
+  "dataviz_categorica": [
+    "#0589F8",
+    "#00D8DA",
+    "#071A3D",
+    "#F39321",
+    "#1F5BD8",
+    "#7EF0F2",
+    "#D73616",
+    "#B8BDC2"
+  ],
+  "dataviz_sequencial": [
+    "#E9F8FB",
+    "#B9EEF2",
+    "#7EDDEB",
+    "#3FC0EC",
+    "#0589F8",
+    "#1F5BD8",
+    "#0D2F6E",
+    "#071A3D"
+  ],
+  "gradientes": {
+    "frio_oficial": {
+      "stops": [
+        [
+          "#00D8DA",
+          0
+        ],
+        [
+          "#0589F8",
+          1
+        ]
+      ],
+      "origem": "oficial (hastes)",
+      "uso": "Hastes, divisórias, destaque de dados; vertical topo→base ou horizontal"
+    },
+    "quente_oficial": {
+      "stops": [
+        [
+          "#D73616",
+          0
+        ],
+        [
+          "#F39321",
+          0.55
+        ],
+        [
+          "#F39321",
+          1
+        ]
+      ],
+      "origem": "oficial (moldura)",
+      "uso": "Acentos e chamadas; nunca concorrer com o frio na mesma área"
+    },
+    "abissal_profundo": {
+      "stops": [
+        [
+          "#030814",
+          0
+        ],
+        [
+          "#071A3D",
+          0.6
+        ],
+        [
+          "#0D2F6E",
+          1
+        ]
+      ],
+      "origem": "nova",
+      "uso": "Fundos Liquid/Motion (radial ou linear 160°)"
+    },
+    "luz_liquida": {
+      "stops": [
+        [
+          "#7EF0F2",
+          0
+        ],
+        [
+          "#00D8DA",
+          0.25
+        ],
+        [
+          "#0589F8",
+          0.6
+        ],
+        [
+          "#071A3D",
+          1
+        ]
+      ],
+      "origem": "nova",
+      "uso": "Reflexos e brilhos 3D, linhas de luz"
+    },
+    "horizonte": {
+      "stops": [
+        [
+          "#FAFAF8",
+          0
+        ],
+        [
+          "#E9F8FB",
+          0.55
+        ],
+        [
+          "#B9EEF2",
+          1
+        ]
+      ],
+      "origem": "nova",
+      "uso": "Fundos claros frios no Essential/UI"
+    }
+  }
+}
