@@ -168,7 +168,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .chr-n{font-size:14px;color:var(--texto2);margin:16px 0 0;font-variant-numeric:tabular-nums}
 .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));border-top:1px solid var(--nevoa);border-left:1px solid var(--nevoa);margin-top:12px}
 .cg.wide{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.ch{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border-right:1px solid var(--nevoa);border-bottom:1px solid var(--nevoa);padding:16px 16px 14px;display:grid;grid-template-rows:76px auto auto auto;gap:4px;min-height:184px;transition:background .16s}
+.ch{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border-right:1px solid var(--nevoa);border-bottom:1px solid var(--nevoa);padding:16px 16px 14px;display:grid;grid-template-rows:76px auto auto auto auto;gap:4px;min-height:184px;transition:background .16s}
 .ch:hover{background:var(--gelo)}
 .ch:focus-visible{outline:2px solid var(--cobalto);outline-offset:-3px}
 .ch .g{font-size:52px;line-height:76px;font-weight:500;white-space:pre;overflow:hidden;text-overflow:clip}
@@ -176,6 +176,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ch b{font-size:15px;font-weight:600;line-height:1.25}
 .ch code{font:500 13px "TRI Sans",system-ui;color:var(--cobalto);letter-spacing:.02em}
 .ch small{font-size:13px;line-height:1.35;color:var(--texto2)}
+.ch .na{font:600 12px "TRI Sans",system-ui;font-style:normal;color:#9A4A00;background:#FFF3E6;justify-self:start;padding:2px 6px}
 .ch .tag{justify-self:start;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--gelo);padding:2px 6px;margin-left:6px}
 .sp{display:inline-flex;align-items:center;height:56px;font-size:52px}
 .sp i{font-style:normal;display:inline-block;width:3px;height:44px;background:var(--ink)}
@@ -323,7 +324,7 @@ footer img{height:28px}
 
     <div class="chr" id="caracteres">
       <h3>Caracteres para copiar</h3>
-      <p class="lede2">Toque ou clique num cartão para copiar o caractere exato. Todos os símbolos abaixo existem na TRI Sans 2.3; se aparecerem diferentes em outro programa, ele está usando outra fonte.</p>
+      <p class="lede2">Toque ou clique num cartão para copiar o caractere exato. Todos os símbolos abaixo existem na TRI Sans. Os marcados “Não existe no Arial” mudam de desenho nos PPTX editáveis em Arial; neles, prefira a alternativa (→ no lugar de ↗, hífen comum no lugar do Unicode).</p>
       <div class="chr-bar">
         <label for="c-q">Buscar<input id="c-q" type="search" placeholder="travessão, seta, euro, grau…" autocomplete="off" spellcheck="false"></label>
         <div class="chips" id="c-f" role="group" aria-label="Filtrar por tarefa"></div>
@@ -465,7 +466,7 @@ const CH = [
  ["ª","ordinal feminino","ordinal a primeira","1ª edição","pt"],["º","ordinal masculino","ordinal o primeiro numero","1º trimestre","pt"],["°","grau","grau temperatura angulo celsius","30 °C · 45°","pt"],
  ["“","aspas duplas de abertura","aspas citacao tipograficas","“Dados viram direção”","pont"],["”","aspas duplas de fechamento","aspas citacao tipograficas","“…direção”","pont"],["‘","aspas simples de abertura","aspas apostrofo","‘a’","pont"],["’","apóstrofo / aspas simples de fechamento","apostrofo aspas","d’água","pont"],
  ["«","aspas angulares de abertura","aspas francesas guillemets","«Bonjour»","pont"],["»","aspas angulares de fechamento","aspas francesas guillemets","«Bonjour»","pont"],["…","reticências","tres pontos","E agora…","pont"],["•","marcador","bullet lista ponto","• item","pont"],["·","ponto médio","separador interponto","Mídia · Dados","pont"],
- ["–","meia-risca (traço eia)","en dash intervalo ate traco","2026–2027","pont"],["—","travessão","em dash travessao traco","Estratégia — resultados","pont"],["‐","hífen (Unicode)","hifen traco","pós-venda","pont"],["‑","hífen inquebrável","hifen nao quebra linha","e‑mail","pont"],["­","hífen opcional (invisível)","soft hyphen hifenizacao invisivel","comu­nicação","pont",1],
+ ["–","meia-risca (traço ene)","en dash intervalo ate traco","2026–2027","pont"],["—","travessão","em dash travessao traco","Estratégia — resultados","pont"],["‐","hífen (Unicode)","hifen traco","pós-venda","pont"],["‑","hífen inquebrável","hifen nao quebra linha","e‑mail","pont"],["­","hífen opcional (invisível)","soft hyphen hifenizacao invisivel","comu­nicação","pont",1],
  ["R$","real (combinação R + $)","real moeda reais dinheiro","R$ 1.000.000,00","fin",0,1],["US$","dólar americano (combinação U + S + $)","dolar moeda","US$ 250 mil","fin",0,1],["€","euro","euro moeda","€ 1.200","fin"],["£","libra","libra moeda","£ 900","fin"],["¥","iene","iene yen moeda","¥ 10.000","fin"],["¢","centavo","centavo cents","99¢","fin"],
  ["%","por cento","porcentagem percentual","66,67%","fin"],["‰","por mil","permil","3‰","fin"],["+","mais","soma positivo","+3,2 p.p.","fin"],["−","sinal de menos","menos negativo subtracao","−12,5%","fin"],["±","mais ou menos","margem erro","±2%","fin"],["×","multiplicação","vezes multiplicar por","6,42×","fin"],["÷","divisão","dividir","10 ÷ 2","fin"],
  ["≈","aproximadamente","aproximado cerca","≈ R$ 2 mi","fin"],["≠","diferente","diferente desigual","A ≠ B","fin"],["≤","menor ou igual","menor igual","≤ 5%","fin"],["≥","maior ou igual","maior igual","≥ 4,5:1","fin"],
@@ -484,7 +485,9 @@ const CONF = [["º ordinal × ° grau","O ordinal tem traço embaixo e acompanha
 const nrm = t => t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const hex = c => [...c].map(x=>"U+"+x.codePointAt(0).toString(16).toUpperCase().padStart(4,"0")).join(" ");
 const glyphHtml = (c,inv) => c==="\u00AD" ? `<span class="g" aria-hidden="true" style="color:var(--texto2)">‐<span class="tag">só na quebra</span></span>` : inv ? `<span class="sp" aria-hidden="true"><i></i><mark>${c===" "?"&nbsp;":c}</mark><i></i></span>` : `<span class="g" aria-hidden="true">${esc(c)}</span>`;
-const card = ([c,n,,ex,,inv,combo]) => `<button type="button" class="ch" data-ch="${esc(c)}" data-n="${esc(n)}" aria-label="Copiar ${esc(n)}${combo?"":" ("+hex(c)+")"}">${glyphHtml(c,inv)}<b>${esc(n)}</b><code>${combo?"combinação":hex(c)}${inv?'<span class="tag">invisível</span>':""}</code><small>${esc(ex)}</small></button>`;
+// 2.31: ausentes do Arial (conferido no cmap do Arial do macOS); no PPTX editável em Arial caem em fonte substituta
+const NA = new Set(["\u2010","\u2011","\u2197","\u2198","\u2713","\u2717","\u202F"]);
+const card = ([c,n,,ex,,inv,combo]) => `<button type="button" class="ch" data-ch="${esc(c)}" data-n="${esc(n)}" aria-label="Copiar ${esc(n)}${combo?"":" ("+hex(c)+")"}">${glyphHtml(c,inv)}<b>${esc(n)}</b><code>${combo?"combinação":hex(c)}${inv?'<span class="tag">invisível</span>':""}</code>${[...c].some(x=>NA.has(x))?'<i class="na">Não existe no Arial</i>':""}<small>${esc(ex)}</small></button>`;
 let CF = "todos";
 $("#c-f").innerHTML = [["todos","Todos"],...CG].map(([k,n]) => `<button type="button" data-cf="${k}" aria-pressed="${k==="todos"}">${n}</button>`).join("");
 function showC(){
@@ -503,7 +506,7 @@ const copyTxt = t => (navigator.clipboard && window.isSecureContext ? navigator.
 document.addEventListener("click", e => { const b=e.target.closest("[data-ch]"); if(!b) return; copyTxt(b.dataset.ch).then(() => say(`Copiado: ${b.dataset.n}`), () => say("Não foi possível copiar. Selecione e use Ctrl/Cmd + C.")); });
 
 // universo 3D e fotografia
-const R3 = [["Simbolo_Claro","Institucional","símbolo em fundo claro","cl"],["Simbolo_Navy","Institucional","símbolo em fundo Navy",""],["Capa_Laminas_Claro","Apresentações","capa clara com lâminas","cl"],["Laminas_Ascendentes","Apresentações","lâminas ascendentes","cl"],["Fundo_Laminas_45_Navy","Backgrounds","lâminas a 45° sobre Navy",""],["Story_Laminas_9x16","Campanhas","formato vertical 9:16",""],["Simbolo_Laca_Transparente","Transparente","laca, fundo transparente","tp"],["Simbolo_Metal_Transparente","Transparente","metal, fundo transparente","tp"]];
+const R3 = [["Simbolo_Claro","Institucional","símbolo em fundo claro","cl"],["Simbolo_Navy","Institucional","símbolo em fundo Navy",""],["Capa_Laminas_Claro","Apresentações","capa clara com lâminas","cl"],["Laminas_Ascendentes","Apresentações","lâminas ascendentes","cl"],["Fundo_Laminas_45_Navy","Backgrounds","lâminas a 45° sobre Navy",""],["Story_Laminas_9x16","Campanhas","formato vertical 9:16",""],["Fundo_Tres_Forcas_Navy","Backgrounds","três forças sobre Navy",""],["Fundo_Aresta_45_Abissal","Backgrounds","aresta a 45° em macro",""],["Fundo_Corredor_Navy","Backgrounds","corredor em perspectiva",""],["Fundo_Campo_Vetores_Gelo","Backgrounds","campo de vetores em Gelo","cl"],["Fundo_Sombras_Longas_Papel","Backgrounds","sombras longas sobre Papel","cl"],["Fundo_Story_Ascensao_Gelo_9x16","Campanhas","story claro 9:16","cl"],["Simbolo_Laca_Transparente","Transparente","laca, fundo transparente","tp"],["Simbolo_Metal_Transparente","Transparente","metal, fundo transparente","tp"]];
 $("#r3").innerHTML = R3.map(([f,p,d,c]) => `<figure><div class="im ${c}"><img loading="lazy" src="assets/3d/Tridente_3D_${f}.webp" alt="Render 3D ${d}"></div><figcaption><b>${p}</b>, ${d}</figcaption></figure>`).join("");
 const FO = [["A_CONC-02","Conceitual","luz que se divide em turquesa e azul"],["A_CONC-01","Conceitual","três verticais na água"],["A_CONC-03","Conceitual","o ângulo de 45° na arquitetura"],["A_INST-03","Institucional","verticais e equipe em escala humana"],["A_EDIT-04","Editorial","processo, trabalho real"],["A_INST-04","Institucional","pessoas concentradas"],["A_CONC-04","Conceitual","onda líquida sobre preto"]];
 $("#fotos").innerHTML = FO.map(([f,p,d]) => `<figure><img loading="lazy" src="assets/foto/Tridente_Foto_${f}.webp" alt="Fotografia ${p.toLowerCase()}: ${d}"><figcaption><b>${p}</b>, ${d}</figcaption></figure>`).join("");
