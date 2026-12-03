@@ -158,6 +158,37 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .slides img{width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 1px 0 var(--nevoa),0 0 0 1px var(--nevoa)}
 /* arquivos */
 .dl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+/* biblioteca de caracteres (2.3) */
+.chr{margin-top:72px;padding-top:56px;border-top:1px solid var(--nevoa)}
+.chr h3{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0}
+.chr .lede2{font-size:17px;color:var(--grafite);max-width:62ch;margin:14px 0 0}
+.chr-bar{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:16px 24px;align-items:end;margin-top:32px}
+.chr-bar label{display:grid;gap:8px;font-size:14px;font-weight:600}
+.chr-bar input{font:16px "TRI Sans",system-ui;padding:12px;border:1.5px solid var(--nevoa);background:#fff;color:var(--ink);border-radius:0;width:100%}
+.chr-n{font-size:14px;color:var(--texto2);margin:16px 0 0;font-variant-numeric:tabular-nums}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));border-top:1px solid var(--nevoa);border-left:1px solid var(--nevoa);margin-top:12px}
+.cg.wide{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.ch{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border-right:1px solid var(--nevoa);border-bottom:1px solid var(--nevoa);padding:16px 16px 14px;display:grid;grid-template-rows:76px auto auto auto;gap:4px;min-height:184px;transition:background .16s}
+.ch:hover{background:var(--gelo)}
+.ch:focus-visible{outline:2px solid var(--cobalto);outline-offset:-3px}
+.ch .g{font-size:52px;line-height:76px;font-weight:500;white-space:pre;overflow:hidden;text-overflow:clip}
+.cg.wide .ch .g{font-size:30px;font-weight:600;white-space:normal;line-height:1.15;display:flex;align-items:center}
+.ch b{font-size:15px;font-weight:600;line-height:1.25}
+.ch code{font:500 13px "TRI Sans",system-ui;color:var(--cobalto);letter-spacing:.02em}
+.ch small{font-size:13px;line-height:1.35;color:var(--texto2)}
+.ch .tag{justify-self:start;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--gelo);padding:2px 6px;margin-left:6px}
+.sp{display:inline-flex;align-items:center;height:56px;font-size:52px}
+.sp i{font-style:normal;display:inline-block;width:3px;height:44px;background:var(--ink)}
+.sp mark{background:repeating-linear-gradient(135deg,var(--turq) 0 4px,#C9F6F7 4px 8px);color:transparent;height:44px;display:inline-block}
+.conf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px}
+.conf>div{background:#fff;border:1px solid var(--nevoa);padding:20px}
+.conf h4{margin:0 0 4px;font-size:18px;font-weight:700}
+.conf p{margin:0 0 14px;font-size:15px;color:var(--grafite);line-height:1.45}
+.conf .pair{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--nevoa);border-left:1px solid var(--nevoa)}
+.conf .pair .ch{min-height:150px}
+.ok-t{color:#11966A}.no-t{color:#D73616}
+.chr h4.sub{font-size:20px;font-weight:700;margin:48px 0 0}
+@media(max-width:600px){.hero h1{font-size:12.4vw}.chr-bar{grid-template-columns:1fr}.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.cg.wide{grid-template-columns:1fr}.conf{grid-template-columns:1fr}.ch{min-height:170px;padding:12px}.ch .g{font-size:44px}}
 @media(max-width:1100px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}.dl .card:first-child{grid-column:span 2}}
 .card{display:grid;grid-template-rows:auto 1fr auto;background:#fff;border:1px solid var(--nevoa);transition:border-color .16s,transform .16s var(--ease)}
 .card:hover{border-color:var(--cobalto);transform:translateY(-2px)}
@@ -211,7 +242,7 @@ footer img{height:28px}
     <h1>Inteligência que conecta.</h1>
     <p class="lede">O sistema visual da Tridente.AG em um só lugar: as regras do logotipo, as cores, a tipografia própria, o universo 3D e os arquivos para usar a marca do jeito certo.</p>
     <div class="acts">
-      <a class="btn" href="downloads/Tridente_Brand_Book_v2.1.pdf">Abrir o Brand Book</a>
+      <a class="btn" href="downloads/Tridente_Brand_Book_v2.2.pdf">Abrir o Brand Book</a>
       <a class="btn ghost" href="#logotipo">Explorar o sistema</a>
     </div>
     <div class="facts">
@@ -289,6 +320,21 @@ footer img{height:28px}
     <div class="weights" id="weights"></div>
     <div class="gtabs chips" id="g-tabs" role="group" aria-label="Conjunto de caracteres"></div>
     <div class="glyphs" id="glyphs" aria-label="Caracteres da TRI Sans"></div>
+
+    <div class="chr" id="caracteres">
+      <h3>Caracteres para copiar</h3>
+      <p class="lede2">Toque ou clique num cartão para copiar o caractere exato. Todos os símbolos abaixo existem na TRI Sans 2.3; se aparecerem diferentes em outro programa, ele está usando outra fonte.</p>
+      <div class="chr-bar">
+        <label for="c-q">Buscar<input id="c-q" type="search" placeholder="travessão, seta, euro, grau…" autocomplete="off" spellcheck="false"></label>
+        <div class="chips" id="c-f" role="group" aria-label="Filtrar por tarefa"></div>
+      </div>
+      <p class="chr-n" id="c-n" aria-live="polite"></p>
+      <div class="cg" id="c-grid"></div>
+      <h4 class="sub">Exemplos prontos</h4>
+      <div class="cg wide" id="c-ex"></div>
+      <h4 class="sub">Diferenças que mais geram erro</h4>
+      <div class="conf" id="c-conf"></div>
+    </div>
     <p class="note" style="margin-top:24px">A TRI Sans é proprietária e de uso interno. Os arquivos de instalação estão no kit interno da marca, não neste portal.</p>
   </div>
 </section>
@@ -404,11 +450,57 @@ upd();
 
 const W9 = [[100,"Thin"],[200,"ExtraLight"],[300,"Light"],[400,"Regular"],[500,"Medium"],[600,"SemiBold"],[700,"Bold"],[800,"ExtraBold"],[900,"Black"]];
 $("#weights").innerHTML = W9.map(([w,n]) => `<div><small>${w} ${n}</small><span style="font-weight:${w}">Inteligência que conecta</span></div>`).join("");
-const SETS = [["Maiúsculas","ABCDEFGHIJKLMNOPQRSTUVWXYZ"],["Minúsculas","abcdefghijklmnopqrstuvwxyz"],["Numerais","0123456789%$€£¥+−×÷=<>"],["Acentos","ÁÀÂÃÄÇÉÊÍÓÔÕÚÜáàâãäçéêíóôõúü"],["Especiais","&@#*?!¿¡()[]{}/\\|\"'“”‘’«»—–-_.,:;…•·→↗"]];
+const SETS = [["Maiúsculas","ABCDEFGHIJKLMNOPQRSTUVWXYZ"],["Minúsculas","abcdefghijklmnopqrstuvwxyz"],["Numerais","0123456789%$€£¥+−×÷=<>"],["Acentos","ÁÀÂÃÄÇÉÊÍÓÔÕÚÜáàâãäçéêíóôõúü"],["Especiais","&@#*?!¿¡()[]{}/\\|\"'“”‘’«»—–-_.,:;…•·→↗↘↔↕✓✗▲▼►■□●○′″∞∆"]];
 $("#g-tabs").innerHTML = SETS.map(([n],i) => `<button type="button" data-g="${i}" aria-pressed="${i===0}">${n}</button>`).join("");
 const showG = i => { $("#glyphs").innerHTML = [...SETS[i][1]].map(c => `<span>${esc(c)}</span>`).join(""); };
 $("#g-tabs").addEventListener("click", e => { const b=e.target.closest("[data-g]"); if(!b) return; $("#g-tabs").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); showG(+b.dataset.g); });
 showG(0);
+
+// biblioteca de caracteres (TRI Sans 2.3). [caractere, nome, termos de busca, exemplo, grupo]
+const CG = [["pt","Português e idiomas"],["pont","Pontuação"],["fin","Finanças e dados"],["set","Setas e listas"],["ref","Referências e medidas"],["esp","Espaços"]];
+const CH = [
+ ...[..."áàâãéêíóôõúüç"].map(c=>[c,`${c} minúsculo`,"acento portugues",`${c==="ç"?"ação":c==="ã"?"pão":c==="õ"?"lições":c==="ü"?"Müller":c==="â"?"câmera":c==="à"?"à tarde":"mídia"}`,"pt"]),
+ ...[..."ÁÀÂÃÉÊÍÓÔÕÚÜÇ"].map(c=>[c,`${c} maiúsculo`,"acento portugues maiuscula versal",`${c==="Ç"?"AÇÃO":c==="Ã"?"MÃO":c==="Õ"?"LIÇÕES":"MÍDIA"}`,"pt"]),
+ ["ñ","eñe minúsculo","espanhol","España","pt"],["Ñ","eñe maiúsculo","espanhol","ESPAÑA","pt"],["¿","interrogação invertida","espanhol pergunta","¿Qué?","pt"],["¡","exclamação invertida","espanhol","¡Hola!","pt"],
+ ["ª","ordinal feminino","ordinal a primeira","1ª edição","pt"],["º","ordinal masculino","ordinal o primeiro numero","1º trimestre","pt"],["°","grau","grau temperatura angulo celsius","30 °C · 45°","pt"],
+ ["“","aspas duplas de abertura","aspas citacao tipograficas","“Dados viram direção”","pont"],["”","aspas duplas de fechamento","aspas citacao tipograficas","“…direção”","pont"],["‘","aspas simples de abertura","aspas apostrofo","‘a’","pont"],["’","apóstrofo / aspas simples de fechamento","apostrofo aspas","d’água","pont"],
+ ["«","aspas angulares de abertura","aspas francesas guillemets","«Bonjour»","pont"],["»","aspas angulares de fechamento","aspas francesas guillemets","«Bonjour»","pont"],["…","reticências","tres pontos","E agora…","pont"],["•","marcador","bullet lista ponto","• item","pont"],["·","ponto médio","separador interponto","Mídia · Dados","pont"],
+ ["–","meia-risca (traço eia)","en dash intervalo ate traco","2026–2027","pont"],["—","travessão","em dash travessao traco","Estratégia — resultados","pont"],["‐","hífen (Unicode)","hifen traco","pós-venda","pont"],["‑","hífen inquebrável","hifen nao quebra linha","e‑mail","pont"],["­","hífen opcional (invisível)","soft hyphen hifenizacao invisivel","comu­nicação","pont",1],
+ ["R$","real (combinação R + $)","real moeda reais dinheiro","R$ 1.000.000,00","fin",0,1],["US$","dólar americano (combinação U + S + $)","dolar moeda","US$ 250 mil","fin",0,1],["€","euro","euro moeda","€ 1.200","fin"],["£","libra","libra moeda","£ 900","fin"],["¥","iene","iene yen moeda","¥ 10.000","fin"],["¢","centavo","centavo cents","99¢","fin"],
+ ["%","por cento","porcentagem percentual","66,67%","fin"],["‰","por mil","permil","3‰","fin"],["+","mais","soma positivo","+3,2 p.p.","fin"],["−","sinal de menos","menos negativo subtracao","−12,5%","fin"],["±","mais ou menos","margem erro","±2%","fin"],["×","multiplicação","vezes multiplicar por","6,42×","fin"],["÷","divisão","dividir","10 ÷ 2","fin"],
+ ["≈","aproximadamente","aproximado cerca","≈ R$ 2 mi","fin"],["≠","diferente","diferente desigual","A ≠ B","fin"],["≤","menor ou igual","menor igual","≤ 5%","fin"],["≥","maior ou igual","maior igual","≥ 4,5:1","fin"],
+ ["←","seta para a esquerda","seta voltar","← anterior","set"],["→","seta para a direita","seta proximo resultado","15% → 22%","set"],["↑","seta para cima","seta alta subir","↑ 12%","set"],["↓","seta para baixo","seta queda descer","↓ 4%","set"],["↗","seta diagonal para cima","seta crescimento tendencia","↗ crescimento","set"],["↘","seta diagonal para baixo","seta queda tendencia","↘ queda","set"],["↔","seta dupla horizontal","seta comparacao ida volta","SP ↔ RJ","set"],["↕","seta dupla vertical","seta variacao","↕ variação","set"],
+ ["✓","marca de seleção (visto)","check certo ok feito","✓ aprovado","set"],["✗","marca de recusa","x errado nao","✗ reprovado","set"],["▲","triângulo para cima","alta subiu variacao positiva","▲ 8,2%","set"],["▼","triângulo para baixo","queda caiu variacao negativa","▼ 3,1%","set"],["►","indicador para a direita","play proximo ponteiro","► próximo passo","set"],
+ ["■","quadrado cheio","legenda grafico quadrado","■ Mídia","set"],["□","quadrado vazio","caixa checkbox legenda","□ pendente","set"],["●","círculo cheio","legenda bolinha status","● ativo","set"],["○","círculo vazio","legenda status inativo","○ inativo","set"],
+ ["©","copyright","direitos autorais copyright","© 2026 Tridente.AG","ref"],["®","marca registrada","registrada","Tridente®","ref"],["™","trademark","marca comercial tm","Brand Studio™","ref"],["§","parágrafo (seção)","secao paragrafo lei","§ 2º","ref"],["†","adaga (nota)","nota rodape cruz","dado estimado†","ref"],["‡","adaga dupla (2ª nota)","nota rodape","fonte‡","ref"],
+ ["¹","sobrescrito 1","nota rodape expoente","Fonte¹","ref"],["²","sobrescrito 2","metro quadrado expoente","120 m²","ref"],["³","sobrescrito 3","metro cubico expoente","3 m³","ref"],["¼","um quarto","fracao","¼ do orçamento","ref"],["½","meio","fracao metade","½ página","ref"],["¾","três quartos","fracao","¾ da verba","ref"],
+ ["′","linha (minutos, pés)","minuto pe primo medida","45′","ref"],["″","duas linhas (segundos, polegadas)","segundo polegada medida","30″","ref"],["№","numeral (Nº)","numero","№ 12","ref"],["∞","infinito","infinito","∞","ref"],["∆","variação (delta)","delta variacao incremento","∆ +12%","ref"],
+ [" ","espaço comum","espaco normal","R$ 10","esp",1],[" ","espaço inquebrável","espaco inquebravel nbsp nao quebra","R$ 1.000 · 30 °C","esp",1],[" ","espaço fino","espaco fino thin","10 000","esp",1],[" ","espaço fino inquebrável","espaco fino inquebravel","30 %","esp",1],[" ","espaço de algarismo","espaco algarismo tabular figure","  9,5","esp",1]];
+const EX = [["R$ 1.000.000,00","Valor em reais (espaço inquebrável após R$)"],["15% → 22%","Evolução com seta"],["−8,5%","Variação negativa com sinal de menos"],["+3,2 p.p.","Pontos percentuais"],["1º trimestre","Ordinal masculino"],["30 °C","Temperatura (grau, não ordinal)"],["Estratégia — resultados","Travessão com espaços"],["2026–2027","Intervalo com meia-risca"],["“Dados viram direção.”","Citação com aspas tipográficas"],["▲ 8,2% · ▼ 3,1%","Variação em relatório"]];
+const CONF = [["º ordinal × ° grau","O ordinal tem traço embaixo e acompanha número de ordem. O grau é um anel e mede temperatura ou ângulo.",["º","ordinal","1º lugar"],["°","grau","30 °C"]],
+ ["x letra × × multiplicação","A letra x não é sinal. Em múltiplos e dimensões use ×.",["x","letra x","6,42x ✗"],["×","multiplicação","6,42× · 1920 × 1080"]],
+ ["- hífen × − menos","O hífen é curto e alto. O sinal de menos tem a largura do + e alinha com os números.",["-","hífen","-12,5% ✗"],["−","menos","−12,5%"]],
+ ["\" aspas retas × “ ” tipográficas","Aspas retas são de código e medidas. No texto use as tipográficas.",["\"","aspas retas","\"Dados\" ✗"],["“”","aspas tipográficas","“Dados”"]]];
+const nrm = t => t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const hex = c => [...c].map(x=>"U+"+x.codePointAt(0).toString(16).toUpperCase().padStart(4,"0")).join(" ");
+const glyphHtml = (c,inv) => c==="\u00AD" ? `<span class="g" aria-hidden="true" style="color:var(--texto2)">‐<span class="tag">só na quebra</span></span>` : inv ? `<span class="sp" aria-hidden="true"><i></i><mark>${c===" "?"&nbsp;":c}</mark><i></i></span>` : `<span class="g" aria-hidden="true">${esc(c)}</span>`;
+const card = ([c,n,,ex,,inv,combo]) => `<button type="button" class="ch" data-ch="${esc(c)}" data-n="${esc(n)}" aria-label="Copiar ${esc(n)}${combo?"":" ("+hex(c)+")"}">${glyphHtml(c,inv)}<b>${esc(n)}</b><code>${combo?"combinação":hex(c)}${inv?'<span class="tag">invisível</span>':""}</code><small>${esc(ex)}</small></button>`;
+let CF = "todos";
+$("#c-f").innerHTML = [["todos","Todos"],...CG].map(([k,n]) => `<button type="button" data-cf="${k}" aria-pressed="${k==="todos"}">${n}</button>`).join("");
+function showC(){
+  const q = nrm($("#c-q").value.trim());
+  const L = CH.filter(r => (CF==="todos"||r[4]===CF) && (!q || nrm(r[0]+" "+r[1]+" "+r[2]+" "+r[3]+" "+hex(r[0])).includes(q)));
+  $("#c-grid").innerHTML = L.map(card).join("");
+  $("#c-n").textContent = L.length ? `${L.length} ${L.length===1?"caractere":"caracteres"}` : "Nada encontrado. Tente “seta”, “menos” ou “espaço”.";
+}
+$("#c-q").addEventListener("input", showC);
+$("#c-f").addEventListener("click", e => { const b=e.target.closest("[data-cf]"); if(!b) return; CF=b.dataset.cf; $("#c-f").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); showC(); });
+showC();
+$("#c-ex").innerHTML = EX.map(([t,d]) => card([t,d,"","Copia o texto exato","",0,1]).replace("combinação","exemplo")).join("");
+$("#c-conf").innerHTML = CONF.map(([h,p,a,b]) => `<div><h4>${esc(h)}</h4><p>${esc(p)}</p><div class="pair">${card([a[0],a[1],"",a[2]])}${card([b[0],b[1],"",b[2]])}</div></div>`).join("");
+const copyLegacy = t => new Promise((ok,no) => { const a=document.createElement("textarea"); a.value=t; a.setAttribute("readonly",""); a.style.position="fixed"; a.style.opacity="0"; document.body.appendChild(a); a.select(); let r=false; try{ r=document.execCommand("copy"); }catch(e){} a.remove(); r?ok():no(); });
+const copyTxt = t => (navigator.clipboard && window.isSecureContext ? navigator.clipboard.writeText(t) : Promise.reject()).catch(() => copyLegacy(t));
+document.addEventListener("click", e => { const b=e.target.closest("[data-ch]"); if(!b) return; copyTxt(b.dataset.ch).then(() => say(`Copiado: ${b.dataset.n}`), () => say("Não foi possível copiar. Selecione e use Ctrl/Cmd + C.")); });
 
 // universo 3D e fotografia
 const R3 = [["Simbolo_Claro","Institucional","símbolo em fundo claro","cl"],["Simbolo_Navy","Institucional","símbolo em fundo Navy",""],["Capa_Laminas_Claro","Apresentações","capa clara com lâminas","cl"],["Laminas_Ascendentes","Apresentações","lâminas ascendentes","cl"],["Fundo_Laminas_45_Navy","Backgrounds","lâminas a 45° sobre Navy",""],["Story_Laminas_9x16","Campanhas","formato vertical 9:16",""],["Simbolo_Laca_Transparente","Transparente","laca, fundo transparente","tp"],["Simbolo_Metal_Transparente","Transparente","metal, fundo transparente","tp"]];
@@ -425,8 +517,8 @@ $("#slides").innerHTML = SL.map(([n,d]) => `<img loading="lazy" src="assets/slid
 // downloads públicos
 const LG = ["original","preto","branco"];
 const DL = [
-  ["Brand Book","15 capítulos: essência, logotipo, cores, tipografia, sistema gráfico, 3D, fotografia, motion, aplicações e diretrizes.","PDF","5,9 MB",[["Abrir PDF","downloads/Tridente_Brand_Book_v2.1.pdf"]],"url(assets/dl/brandbook.webp)"],
-  ["Guia rápido","As 24 páginas essenciais para consulta no dia a dia.","PDF","2,7 MB",[["Abrir PDF","downloads/Tridente_Guia_Rapido_v2.1.pdf"]],"url(assets/dl/guia.webp)"],
+  ["Brand Book","15 capítulos, 52 páginas, texto selecionável: essência, logotipo, cores, tipografia, sistema gráfico, 3D, fotografia, motion, aplicações e diretrizes.","PDF","8,9 MB",[["Abrir PDF","downloads/Tridente_Brand_Book_v2.2.pdf"]],"url(assets/dl/brandbook.webp)"],
+  ["Guia rápido","As 24 páginas essenciais para consulta no dia a dia.","PDF","2,9 MB",[["Abrir PDF","downloads/Tridente_Guia_Rapido_v2.2.pdf"]],"url(assets/dl/guia.webp)"],
   ["Logotipos","Horizontal e vertical, nas versões colorida, escura e branca. SVG para tudo; PNG transparente em alta.","SVG, PNG","até 0,2 MB cada",
     [...LG.map(v => [`Horizontal ${v} SVG`,`downloads/logos/tridente-logo-${v}.svg`]), ...LG.map(v => [`Horizontal ${v} PNG`,`downloads/logos/tridente-logo-${v}_2400px.png`]), ...LG.map(v => [`Vertical ${v} SVG`,`downloads/logos/tridente-logo-vertical-${v}.svg`]), ...LG.map(v => [`Vertical ${v} PNG`,`downloads/logos/tridente-logo-vertical-${v}_2048px.png`])],"","assets/logo/tridente-logo-branco.svg"],
   ["Paleta de cores","Valores oficiais em CSS e JSON (HEX, RGB, CMYK de referência) e a matriz de contraste.","CSS, JSON","< 20 KB",[["Cores CSS","downloads/paleta/tridente_cores.css"],["Cores JSON","downloads/paleta/tridente_cores.json"],["Contraste JSON","downloads/paleta/matriz_contraste_wcag.json"]],"linear-gradient(90deg,#00D8DA 25%,#0589F8 25% 50%,#D73616 50% 75%,#F39321 75%)"],
